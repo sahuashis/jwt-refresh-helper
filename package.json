@@ -1,0 +1,48 @@
+{
+  "name": "jwt-refresh-helper",
+  "version": "1.0.0",
+  "description": "Auto JWT token refresh for MERN stack — handles token expiry, request queuing, and auto logout",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsup src/index.ts --format cjs,esm --dts",
+    "dev": "tsup src/index.ts --format cjs,esm --dts --watch"
+  },
+  "keywords": [
+    "jwt",
+    "refresh-token",
+    "axios",
+    "react",
+    "mern",
+    "authentication",
+    "auth",
+    "token"
+  ],
+  "author": "Ashis Kumar Sahu",
+  "license": "MIT",
+  "peerDependencies": {
+    "axios": ">=1.0.0",
+    "react": ">=17.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.21",
+    "@types/react": "^19.2.16",
+    "tsup": "^8.4.0",
+    "typescript": "^5.8.3"
+  },
+  "dependencies": {
+    "axios": ">=1.0.0"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ]
+}
